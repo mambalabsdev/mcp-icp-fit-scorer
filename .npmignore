@@ -9,3 +9,4 @@ tsconfig.json
 .idea/
 .mcp.json
 .cursor-plugin/
+gemini-extension.json

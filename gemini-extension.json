@@ -1,0 +1,25 @@
+{
+  "name": "mcp-icp-fit-scorer",
+  "version": "1.3.1",
+  "description": "MCP server for ICP Fit Scorer. Scores a company against your ideal customer profile with weighted signals via Apify. Returns a 0 to 100 score, a tier, and a per-signal breakdown. Clay-ready output.",
+  "mcpServers": {
+    "mcp-icp-fit-scorer": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-icp-fit-scorer"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}
