@@ -1,0 +1,48 @@
+{
+  "name": "mamba-icp-scorer",
+  "displayName": "ICP Fit Scorer",
+  "version": "1.3.1",
+  "description": "MCP server for ICP Fit Scorer. Scores a company against your ideal customer profile with weighted signals via Apify. Returns a 0 to 100 score, a tier, and a per-signal breakdown. Clay-ready output.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/icp-fit-scorer",
+  "repository": "https://github.com/mambalabsdev/mcp-icp-fit-scorer",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "icp",
+    "lead-scoring",
+    "qualification",
+    "apify",
+    "clay",
+    "lead-generation"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/icp-fit-scorer",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-icp-fit-scorer/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-icp-scorer": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-icp-fit-scorer@1.3.1"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}

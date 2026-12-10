@@ -10,3 +10,4 @@ tsconfig.json
 .mcp.json
 .cursor-plugin/
 gemini-extension.json
+.claude-plugin/
