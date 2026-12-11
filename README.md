@@ -6,6 +6,8 @@
 
 An MCP server that scores a company against your ideal customer profile. It wraps the Mamba Labs ICP Fit Scorer actor on Apify and returns a Clay-ready flat JSON row to any MCP client.
 
+![ICP Fit Scorer output sample](docs/screenshots/icp-account-lead-scoring-fit-scorer-0-100-for-clay.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
